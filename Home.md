@@ -6,4 +6,4 @@
 ### ↓
 * https://orth.dbcls.jp/ontology
 ### ↓
-* https://raw.githubusercontent.com/orthordf/ontology/main/v1.ttl
+* https://raw.githubusercontent.com/dbcls/orthology/master/ontology.ttl
