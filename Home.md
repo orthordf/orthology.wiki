@@ -4,8 +4,8 @@
 * https://purl.org/orthordf/ontology (spatial)
 * https://purl.org/orth/ontology
 
-↓
+    ↓
 * https://orth.dbcls.jp/ontology
 
-↓
+    ↓
 * https://raw.githubusercontent.com/dbcls/orthology/master/ontology.ttl
